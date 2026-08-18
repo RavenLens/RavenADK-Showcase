@@ -1,3 +1,6 @@
+[![RavenADK Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?logo=discord&logoColor=white)](https://discord.gg/XJed3eKn4v)
+[![RavenADK Documentation](https://img.shields.io/badge/documentation-read-informational.svg?logo=read-the-docs&logoColor=white)](https://ravenalliance.gitbook.io/ravenalliance-docs)
+
 # RavenADK Showcase
 This is place where RavenADK shows-off its capabilities as implementation in Agentic Production applications
 
